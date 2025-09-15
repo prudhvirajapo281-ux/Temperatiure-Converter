@@ -1,0 +1,46 @@
+#container {
+
+    width: 500px;
+    height: 300px;
+    border: 5px solid black;
+    align-items: center;
+    justify-content: center;
+    background-color: skyblue;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+
+}
+
+#cs,
+#fh {
+    width: 200px;
+    height: 30px;
+    font-size: larger;
+    font-weight: bold;
+    color: red;
+    background-color:pink;
+
+}
+
+#c-heading,
+#f-heading {
+    background: linear-gradient(blue, red);
+    color: transparent;
+    background-clip: text;
+    font-weight: bolder;
+
+
+}
+#heading
+{
+
+    font-size: 35px;
+    background: linear-gradient(orange,black);
+    color: transparent;
+    background-clip: text;
+   background-color: black;
+
+}
